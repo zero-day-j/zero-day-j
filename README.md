@@ -1,18 +1,33 @@
-## PixelCity
+# `whoami` — `Z3R0_D4Y-_|`
 
-**PixelCity** is a project I built. Check it out at my domains below.
-So for now there is not really much to see but that will change.
+> *"Understand the abstraction, then look underneath it."*
 
-## Domains
+I focus on **systems behavior, network protocols, binary analysis, and security tooling**. This profile collects scripts, lab notes, CTF writeups, and experiments built while exploring how software and infrastructure fail—and how to harden them.
 
-- [PixelCity.top](https://pixelcity.top)
-- [PixelCity.dev](https://pixelcity.dev)
+---
 
-## About Me
+### Focus Areas
+* **Exploit & Vulnerability Research:** Memory corruption concepts, patch diffing, and root-cause analysis in lab environments.
+* **Reverse Engineering & Tooling:** Static/dynamic analysis workflows, small parsers, and automation utilities.
+* **Networking & Recon:** Protocol inspection, traffic analysis, and defensive telemetry.
+* **CTFs & Labs:** Practical challenges in pwn, reversing, web exploitation, and forensics.
 
-- I'm a **Java Developer**
-- Founder of **PixelCity**
-- Always learning and building
+---
 
-## 🌲 Powered by Dataforest Cloud
-<a href="https://cloud.dataforest.net/ref/smnhu9qogsy9"><img src="https://cloud.dataforest.net/badge/dataforest-color.svg" alt="Powered by dataforest Cloud" /></a>
+### Stack & Daily Drivers
+* **Languages:** `Python` `C` `Rust` `Go` `Bash` `PowerShell`
+* **Analysis & Labs:** `GDB` `Radare2 / Ghidra` `Wireshark` `Linux` `Docker` `QEMU`
+
+---
+
+### Featured Repositories
+* **`[repo-name-1]`** — `[One-line summary of a scanner, parser, or lab script.]`
+* **`[repo-name-2]`** — `[One-line summary of a CTF notes/writeup collection or automation tool.]`
+* **`[repo-name-3]`** — `[One-line summary of a small systems or networking utility.]`
+
+---
+
+### Scope & Ethics
+All scripts, proof-of-concepts, and labs here are intended for **authorized testing, education, and defensive research** on systems you own or have explicit permission to test.
+
+* **Comms:** `[PGP fingerprint or link]` • `[Handle / X / Mastodon / Website]`
