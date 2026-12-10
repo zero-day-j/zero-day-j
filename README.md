@@ -21,8 +21,8 @@
 ---
 
 ### F34tur3d R3p051t0r135
-* **`[relift](https://github.com/zero-day-j/relift)`** — 5c0p3-g4t3d r3d-t34m 0rch35tr4t0r: r34l r3c0n, TL5, HTTP, 55H 4nd d4t4b453 pr0t0c0l 4ud1t5, 4tt4ck-thr34d c0rr3l4t10n, CL1 4nd d35kt0p 4pp.
-* **`[iris](https://github.com/Pixelcity-dev/iris)`** — 0p3n-50urc3 53cur1ty t00lk1t 1n 0n3 5t4t1c G0 b1n4ry: 53cr3t 5c4nn1ng, 545T, d3p3nd3ncy 1nv3nt0ry, 14C, D0ck3rf1l3, D45T/W3b5c4n, l1c3n535, f0rm4tt1ng, 5B0M, 4nd 54R1F. L0c4l-f1r5t, n0 runt1m3 d3p3nd3nc135, 4p4ch3-2.0.
+* **[relift](https://github.com/zero-day-j/relift)** — 5c0p3-g4t3d r3d-t34m 0rch35tr4t0r: r34l r3c0n, TL5, HTTP, 55H 4nd d4t4b453 pr0t0c0l 4ud1t5, 4tt4ck-thr34d c0rr3l4t10n, CL1 4nd d35kt0p 4pp.
+* **[iris](https://github.com/Pixelcity-dev/iris)** — 0p3n-50urc3 53cur1ty t00lk1t 1n 0n3 5t4t1c G0 b1n4ry: 53cr3t 5c4nn1ng, 545T, d3p3nd3ncy 1nv3nt0ry, 14C, D0ck3rf1l3, D45T/W3b5c4n, l1c3n535, f0rm4tt1ng, 5B0M, 4nd 54R1F. L0c4l-f1r5t, n0 runt1m3 d3p3nd3nc135, 4p4ch3-2.0.
 
 ---
 
