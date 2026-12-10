@@ -21,8 +21,8 @@ I focus on **systems behavior, network protocols, binary analysis, and security 
 ---
 
 ### Featured Repositories
-* **`relift`** — `Scope-gated red-team orchestrator: real recon, TLS, HTTP, SSH and database protocol audits, attack-thread correlation, CLI and desktop app. `
-* **`ìris`** — `open-source security toolkit in one static Go binary: secret scanning, SAST, dependency inventory, IaC, Dockerfile, DAST/WebScan, licenses, formatting, SBOM, and SARIF. Local-first, no runtime dependencies, Apache-2.0.`
+* **`[relift]`** — `Scope-gated red-team orchestrator: real recon, TLS, HTTP, SSH and database protocol audits, attack-thread correlation, CLI and desktop app. `
+* **`[ìris]`** — `open-source security toolkit in one static Go binary: secret scanning, SAST, dependency inventory, IaC, Dockerfile, DAST/WebScan, licenses, formatting, SBOM, and SARIF. Local-first, no runtime dependencies, Apache-2.0.`
 
 ---
 
