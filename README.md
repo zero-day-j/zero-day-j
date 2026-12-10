@@ -15,19 +15,21 @@ I focus on **systems behavior, network protocols, binary analysis, and security 
 ---
 
 ### Stack & Daily Drivers
-* **Languages:** `Python` `C` `Rust` `Go` `Bash` `PowerShell`
+* **Languages:** `Python` `Java` `Bash` `PowerShell`
 * **Analysis & Labs:** `GDB` `Radare2 / Ghidra` `Wireshark` `Linux` `Docker` `QEMU`
 
 ---
 
 ### Featured Repositories
-* **`[repo-name-1]`** — `[One-line summary of a scanner, parser, or lab script.]`
-* **`[repo-name-2]`** — `[One-line summary of a CTF notes/writeup collection or automation tool.]`
-* **`[repo-name-3]`** — `[One-line summary of a small systems or networking utility.]`
+* **`relift`** — `Scope-gated red-team orchestrator: real recon, TLS, HTTP, SSH and database protocol audits, attack-thread correlation, CLI and desktop app. `
+* **`ìris`** — `open-source security toolkit in one static Go binary: secret scanning, SAST, dependency inventory, IaC, Dockerfile, DAST/WebScan, licenses, formatting, SBOM, and SARIF. Local-first, no runtime dependencies, Apache-2.0.`
 
 ---
 
 ### Scope & Ethics
 All scripts, proof-of-concepts, and labs here are intended for **authorized testing, education, and defensive research** on systems you own or have explicit permission to test.
 
-* **Comms:** `[PGP fingerprint or link]` • `[Handle / X / Mastodon / Website]`
+### Comms & Verification
+* **PGP Fingerprint:** `59AB B46A E020 52D8 47F2  9E15 B1EB 3B32 9766 846A`
+* **Key Lookup:** `gpg --keyserver keys.openpgp.org --recv-keys 59ABB46AE02052D847F29E15B1EB3B329766846A`
+* **Contact:** `jay@pixelcity.dev`
